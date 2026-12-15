@@ -26,3 +26,18 @@ num2 = int(input("Enter second number: "))
 result = num1 + num2
 print("The sum of", num1, "and", num2, "is", result)
 '''
+#Exercise 5:
+'''
+length = float(input("Enter the Length of the rectangle: "))
+width = float(input("Enter the Width of the rectangle: "))
+area = length * width
+print("The area of the rectangle is: ", area)
+'''
+#Exercise 6:
+maths_marks = float(input("Enter your Maths marks: "))
+science_marks = float(input("Enter your Science marks: "))
+french_marks = float(input("Enter your French marks: "))
+total_marks = maths_marks + science_marks + french_marks
+average_marks = total_marks / 3
+print("\nYour total marks are:", total_marks)
+print("Your average marks are:", average_marks)
